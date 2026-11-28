@@ -1,4 +1,4 @@
-<img width="2426" height="1356" alt="image" src="https://github.com/user-attachments/assets/4d635b7b-a1a4-4243-8ccb-fef9730d4b91" /># Nextstrain-SARS-CoV-2-open
+# Nextstrain-SARS-CoV-2-open
 Nextstrain SARS-CoV-2 open - Genomic sequencing analysis
 
 DataViz Project on topic of COVID-19 genomic sequencing, consuming the [Nextstrain SARS-CoV-2 open dataset](https://docs.nextstrain.org/projects/ncov/en/latest/reference/remote_inputs.html). 
