@@ -60,7 +60,9 @@ The available sites presenting data on genomic sequencing are typically limited 
 
 In this project, the data from those sources is presented in an interactive data visualisation tool: [Power BI](https://powerbi.microsoft.com). This allows interactive filtering of the data in the table, for easier analysis.
 
-Earlier lineages are translated into the commonly known variant names (e.g. Delta) following the [WHO naming](https://www.who.int/en/activities/tracking-SARS-CoV-2-variants/). More recent lineages are grouped into "clans", roughly following the work of the Variant Trackers group e.g. [T. Ryan Gregory](https://twitter.com/TRyanGregory). These are grouped using the field Lineage L2, for example the Lineage L2 "clan" BA.2.86.* includes the BA.2.86 lineage and all it's descendents. The Lineage L2 "clans" are mutually exclusive, so XBB.1.9.* excludes all of the EG.5.* lineages.
+Data download and extraction is achieved using the nextclade-open-download.py python script from my project [nextclade-tools](https://github.com/Mike-Honey/nextclade-tools/). The file nextclade.tsv.zst is not currently required, so can be commented out to save resources.
+
+Earlier lineages are translated into the commonly known variant names (e.g. Delta) following the [WHO naming](https://www.who.int/en/activities/tracking-SARS-CoV-2-variants/). More recent lineages are grouped into "clans", roughly following the work of the Variant Trackers group e.g. [Ryan Hisner](https://bsky.app/profile/ryanhisner.bsky.social) and [Federico Gueli](https://bsky.app/profile/siamosolocani.bsky.social). These are grouped using the field Lineage L2, for example the Lineage L2 "clan" BA.2.86.* includes the BA.2.86 lineage and all it's descendents. The Lineage L2 "clans" are mutually exclusive, so XBB.1.9.* excludes all of the EG.5.* lineages.
 
 The default country selection for most pages is the UK. This dataset now represents the only open dataset covering the UK. 
 
